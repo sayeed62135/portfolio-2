@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Sayeed | Web Developer, Oracle APEX & Cyber Security Expert</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional Web Developer specializing in Oracle APEX, Database Development, Ethical Hacking, and Cyber Security. Transforming complex challenges into secure, scalable digital solutions.">
+    <meta name="keywords" content="Mohammad Sayeed, Web Developer, Oracle APEX, Database Developer, Ethical Hacking, Cyber Security, PHP MySQL, 3D Portfolio">
+    <meta name="author" content="Mohammad Sayeed">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Mohammad Sayeed | 3D Portfolio Experience">
+    <meta property="og:description" content="Explore my interactive 3D portfolio showcasing web development, Oracle APEX, and cyber security projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:image" content="https://yourwebsite.com/assets/img/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammad Sayeed | 3D Portfolio">
+    <meta name="twitter:description" content="Interactive 3D portfolio showcasing web development & cyber security expertise">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    
+    <!-- Fonts - Preload for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="assets/css/3d-portfolio.css">
+</head>
+<body>
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Loading Screen -->
+    <div id="loader" role="status" aria-live="polite">
+        <div class="loader-spinner"></div>
+        <p style="margin-top: 20px; letter-spacing: 2px; color: var(--accent-gold);">LOADING EXPERIENCE</p>
+    </div>
+
+    <!-- 3D Canvas -->
+    <div id="canvas-container" aria-hidden="true"></div>
+
+    <!-- UI Overlay -->
+    <div class="ui-layer">
+        
+        <!-- Header -->
+        <header class="top-bar">
+            <div class="logo" role="banner">Mohammad <span>Sayeed</span></div>
+            <nav class="social-links" aria-label="Social media links">
+                <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="bi bi-github"></i>
+                </a>
+                <a href="mailto:sayeed.swadeshit@gmail.com" aria-label="Email">
+                    <i class="bi bi-envelope"></i>
+                </a>
+            </nav>
+        </header>
+
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar-nav" role="navigation" aria-label="Main navigation">
+            <button class="nav-item active" data-target="home" data-cam-pos="0,0,5" aria-label="Navigate to Home">Home</button>
+            <button class="nav-item" data-target="about" data-cam-pos="5,2,5" aria-label="Navigate to About">About</button>
+            <button class="nav-item" data-target="resume" data-cam-pos="-5,0,5" aria-label="Navigate to Resume">Resume</button>
+            <button class="nav-item" data-target="services" data-cam-pos="0,5,2" aria-label="Navigate to Services">Services</button>
+            <button class="nav-item" data-target="portfolio" data-cam-pos="0,2,8" aria-label="Navigate to Portfolio">Portfolio</button>
+            <button class="nav-item" data-target="contact" data-cam-pos="0,-2,5" aria-label="Navigate to Contact">Contact</button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area" id="main-content">
+            
+            <!-- HOME SECTION -->
+            <section id="home" class="section-panel active" aria-labelledby="home-title">
+                <span class="section-subtitle">Web Developer & Security Expert</span>
+                <h1 id="home-title" class="section-title">Building the <br><span style="color: var(--accent-gold);">Future</span> of Web</h1>
+                <div class="section-text">
+                    Specializing in Oracle APEX, Database Architecture, and Cyber Security. I transform complex challenges into secure, scalable digital realities.
+                </div>
+                <button class="btn-gold" onclick="navigateTo('portfolio')" aria-label="View my portfolio">View My Work</button>
+            </section>
+
+            <!-- ABOUT SECTION -->
+            <section id="about" class="section-panel" aria-labelledby="about-title">
+                <span class="section-subtitle">Who I Am</span>
+                <h1 id="about-title" class="section-title">Mohammad Sayeed</h1>
+                <div class="section-text">
+                    <p>I am a technology professional focused on building reliable, secure, and scalable digital solutions. With a background spanning web development, enterprise software (ERP), and cyber security.</p>
+                    <br>
+                    <p>My journey started with static websites and evolved into full-stack enterprise applications. I actively focus on secure coding, ethical hacking, and ensuring every system I build is production-ready.</p>
+                </div>
+                <div class="grid-cards">
+                    <div class="card">
+                        <i class="bi bi-puzzle-piece" style="color:var(--accent-gold); font-size: 1.5rem; margin-bottom:10px;" aria-hidden="true"></i>
+                        <h4>Problem Solver</h4>
+                        <p>Complex logic & algorithms.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-shield-check" style="color:var(--accent-gold); font-size: 1.5rem; margin-bottom:10px;" aria-hidden="true"></i>
+                        <h4>Security First</h4>
+                        <p>Ethical hacking & audits.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RESUME SECTION -->
+            <section id="resume" class="section-panel" aria-labelledby="resume-title">
+                <span class="section-subtitle">My Journey</span>
+                <h1 id="resume-title" class="section-title">Experience</h1>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2025 - Present</div>
+                    <h3 class="timeline-title">Cyber Security Specialist</h3>
+                    <p class="timeline-desc">Independent Security Practice - Vulnerability assessment, penetration testing, and secure application architecture.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2023 - Present</div>
+                    <h3 class="timeline-title">Enterprise Software Architect</h3>
+                    <p class="timeline-desc">Freelance & Client Projects - ERP, HR, Clinic Management Systems using Oracle APEX & PHP.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2023</div>
+                    <h3 class="timeline-title">Web Design & Development</h3>
+                    <p class="timeline-desc">Professional training from UY Lab - Advanced static, dynamic, and WordPress solutions.</p>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <h3 style="color:var(--text-primary); font-family:var(--font-heading); margin-bottom:15px;">Core Skills</h3>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                        <span class="skill-badge">Oracle APEX</span>
+                        <span class="skill-badge">PHP & MySQL</span>
+                        <span class="skill-badge">Ethical Hacking</span>
+                        <span class="skill-badge">ERP Systems</span>
+                        <span class="skill-badge">Database Design</span>
+                        <span class="skill-badge">Cyber Security</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SERVICES SECTION -->
+            <section id="services" class="section-panel" aria-labelledby="services-title">
+                <span class="section-subtitle">What I Do</span>
+                <h1 id="services-title" class="section-title">Services</h1>
+                <div class="grid-cards">
+                    <div class="card">
+                        <i class="bi bi-code-slash" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>Custom Web Development</h4>
+                        <p>Tailored websites and web apps built with modern technologies for optimal performance.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-window-sidebar" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>Oracle APEX Applications</h4>
+                        <p>Low-code, data-driven enterprise applications that accelerate business solutions.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-terminal" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>Ethical Hacking</h4>
+                        <p>Professional security audits and vulnerability assessments to protect your digital assets.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-database" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>Database Design</h4>
+                        <p>Optimized MySQL and Oracle database architecture for reliability and performance.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-shield-lock" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>Cybersecurity Consulting</h4>
+                        <p>Strategic security planning and implementation to safeguard your business.</p>
+                    </div>
+                    <div class="card">
+                        <i class="bi bi-diagram-3" style="color:var(--accent-gold); font-size:2rem; margin-bottom:15px;" aria-hidden="true"></i>
+                        <h4>ERP Solutions</h4>
+                        <p>Complete enterprise resource planning systems tailored to your workflow.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PORTFOLIO SECTION -->
+            <section id="portfolio" class="section-panel" aria-labelledby="portfolio-title">
+                <span class="section-subtitle">Selected Works</span>
+                <h1 id="portfolio-title" class="section-title">Portfolio</h1>
+                
+                <div class="portfolio-grid-container">
+                    <div class="portfolio-grid">
+                        
+                        <!-- Project 1: Travel Agency 3 -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/travel-3.png" 
+                                     alt="Elite Voyages - Digital Agency Website" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/travel3/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://sayeed62135.github.io/travel-3/" target="_blank" rel="noopener noreferrer" aria-label="Visit Elite Voyages website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/travel-3.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>Elite Voyages</h4>
+                                <p>Digital Agency Website</p>
+                                <div class="portfolio-tags">
+                                    <span>Business</span><span>Agency</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 2: BMW Showcase 2 -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/bmw-2.png" 
+                                     alt="BMW Showcase 2 - Luxury Automotive Presentation" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/bmw2/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://sayeed62135.github.io/bmw-2/" target="_blank" rel="noopener noreferrer" aria-label="Visit BMW Showcase website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/bmw-2.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>BMW Showcase 2</h4>
+                                <p>Luxury Automotive</p>
+                                <div class="portfolio-tags">
+                                    <span>Corporate</span><span>Automotive</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Subflex Agency -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/subflex.png" 
+                                     alt="Subflex Agency - Digital Marketing Platform" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/subflex/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://www.subflex.agency/" target="_blank" rel="noopener noreferrer" aria-label="Visit Subflex Agency website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/subflex.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>Subflex Agency</h4>
+                                <p>Digital Agency</p>
+                                <div class="portfolio-tags">
+                                    <span>Business</span><span>Agency</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 4: UMZ Madrasa -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/umz.png" 
+                                     alt="UMZ Madrasa - Educational Institution Website" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/umz/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://www.umzmadrasa.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit UMZ Madrasa website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/umz.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>UMZ Madrasa</h4>
+                                <p>Educational Institution</p>
+                                <div class="portfolio-tags">
+                                    <span>Education</span><span>Institution</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 5: RIJM BD -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/rijm.png" 
+                                     alt="RIJM Bangladesh - Organization Website" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/rijm/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://www.rijmbd.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit RIJM Bangladesh website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/rijm.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>RIJM Bangladesh</h4>
+                                <p>Organization</p>
+                                <div class="portfolio-tags">
+                                    <span>Corporate</span><span>Organization</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 6: 10 Takar Sheba -->
+                        <article class="portfolio-card">
+                            <div class="portfolio-img">
+                                <img src="assets/img/portfolio/10ts.png" 
+                                     alt="10 Takar Sheba - E-commerce Platform" 
+                                     loading="lazy"
+                                     onerror="this.src='https://picsum.photos/seed/10ts/400/300'">
+                                <div class="portfolio-overlay">
+                                    <a href="https://www.10takarsheba.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit 10 Takar Sheba website">
+                                        <i class="bi bi-link"></i>
+                                    </a>
+                                    <a href="assets/img/portfolio/10ts.png" class="glightbox" aria-label="View project screenshot">
+                                        <i class="bi bi-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h4>10 Takar Sheba</h4>
+                                <p>E-commerce</p>
+                                <div class="portfolio-tags">
+                                    <span>Business</span><span>E-commerce</span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                    
+                    <div class="portfolio-load-more">
+                        <button class="btn-gold" id="loadMoreBtn" aria-label="Load more projects">Load More Projects</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="section-panel" aria-labelledby="contact-title">
+                <span class="section-subtitle">Get In Touch</span>
+                <h1 id="contact-title" class="section-title">Let's Collaborate</h1>
+                <div class="section-text">
+                    Ready to start a project? Fill out the form below or reach out via email at 
+                    <a href="mailto:sayeed.swadeshit@gmail.com" style="color: var(--accent-gold);">sayeed.swadeshit@gmail.com</a>
+                </div>
+                
+                <div class="contact-container">
+                    <form id="contactForm" class="contact-form" aria-label="Contact form">
+                        <div class="form-group">
+                            <label for="name" class="sr-only">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="sr-only">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Your Email" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="sr-only">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="sr-only">Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Message" required aria-required="true"></textarea>
+                        </div>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                        <button type="submit" class="btn-gold">Send Message</button>
+                    </form>
+                    
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Lake View Society, Dhaka 1212</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-telephone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+880 1872 695436</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>sayeed.swadeshit@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Scripts - Deferred for performance -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script defer src="assets/js/3d-scene.js"></script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/contact-form.js"></script>
+
+    <!-- Inline critical JavaScript -->
+    <script>
+        // Remove loader when page is loaded
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const loader = document.getElementById('loader');
+                loader.style.opacity = '0';
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+    </script>
+
+</body>
+</html>
